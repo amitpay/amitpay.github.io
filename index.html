@@ -43,6 +43,7 @@ h1{font-weight:700;font-size:clamp(38px,5.2vw,66px);line-height:1.05;letter-spac
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:10px;font-weight:600;text-decoration:none}
 .btn-primary{background:var(--btn);color:var(--btnink)}
 .btn-ghost{border:1.5px solid var(--ink);color:var(--ink)}
+button.btn{font:inherit;font-weight:600;background:transparent;cursor:pointer}
 .code{background:#14181F;color:#D8DEE6;border-radius:16px;padding:28px;font-family:'JetBrains Mono',monospace;font-size:14px;line-height:1.8}
 .code .dots{display:flex;gap:8px;padding-bottom:18px}
 .code .dots i{width:11px;height:11px;border-radius:50%;background:#3A4250}
@@ -249,6 +250,8 @@ footer small{color:#9AA4B2;font-size:14px;padding-top:24px}
 <h2>Hiring a backend engineer for payments? Let's talk.</h2>
 <div class="actions">
 <a class="btn btn-primary" href="mailto:amittandon135@gmail.com">amittandon135@gmail.com</a>
+<a class="btn btn-ghost" href="https://mail.google.com/mail/?view=cm&fs=1&to=amittandon135@gmail.com" target="_blank" rel="noopener">Open in Gmail</a>
+<button class="btn btn-ghost" id="copyBtn" type="button" data-email="amittandon135@gmail.com">Copy email</button>
 <a class="btn btn-ghost" href="https://github.com/amitpay">GitHub</a>
 <a class="btn btn-ghost" href="https://www.linkedin.com/in/amitpay/">LinkedIn</a>
 </div>
@@ -265,6 +268,13 @@ var t=d.getAttribute('data-theme')==='dark'?'light':'dark';
 d.setAttribute('data-theme',t);
 try{localStorage.setItem('theme',t);}catch(e){}
 });
+var cb=document.getElementById('copyBtn');
+if(cb){cb.addEventListener('click',function(){
+var e=cb.getAttribute('data-email');
+function done(){cb.textContent='Copied!';setTimeout(function(){cb.textContent='Copy email';},2000);}
+function fb(){var x=document.createElement('textarea');x.value=e;document.body.appendChild(x);x.select();try{document.execCommand('copy');done();}catch(err){cb.textContent=e;}document.body.removeChild(x);}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(e).then(done,fb);}else{fb();}
+});}
 })();
 </script>
 </body>
