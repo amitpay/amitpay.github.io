@@ -3,112 +3,268 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Amit — Java Backend Engineer</title>
-<meta name="description" content="Amit — Java backend engineer in Bengaluru building payment systems with Spring Boot and Kafka.">
-<style>html{scroll-behavior:smooth}</style>
+<title>Amit — Java Backend Engineer | Payments, Crypto &amp; AI</title>
+<meta name="description" content="Amit, a Java backend engineer in Bengaluru with 5 years in fintech: payment gateways, Request-to-Pay, crypto wallets and AI-powered support. Built with Spring Boot and Kafka.">
+<meta name="theme-color" content="#14181F">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://amitpay.github.io/">
+<meta property="og:title" content="Amit — Java Backend Engineer">
+<meta property="og:description" content="I build payment systems that don't charge you twice. Java, Spring Boot, Kafka, crypto wallets and AI-powered support.">
+<meta name="twitter:card" content="summary">
+<script>
+(function(){try{var t=localStorage.getItem('theme');if(!t){t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#F6F5F1}
-a{color:#0F5F58}a:hover{color:#0A3F3A}
+:root{--bg:#F6F5F1;--ink:#14181F;--muted:#3A4250;--soft:#5B6472;--accent:#0F5F58;--card:#FFFFFF;--line:#E3E1DA;--tint:#E6F2EF;--btn:#14181F;--btnink:#F6F5F1;--dia-fill:#E6F2EF;--dia-stroke:#0F5F58}
+[data-theme="dark"]{--bg:#0F1318;--ink:#EEF1F5;--muted:#BAC3CF;--soft:#98A3B1;--accent:#7DD3C0;--card:#171C24;--line:#2A313C;--tint:#16302D;--btn:#7DD3C0;--btnink:#0F1318;--dia-fill:#16302D;--dia-stroke:#7DD3C0}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-size:17px;line-height:1.6}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;margin:0}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 32px}
+header .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;padding-top:24px;padding-bottom:24px}
+.logo{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px;color:var(--ink);text-decoration:none}
+.logo span{color:var(--accent)}
+nav{display:flex;flex-wrap:wrap;gap:8px 26px;align-items:center;font-size:15px;font-weight:500}
+nav a{color:var(--muted);text-decoration:none}
+nav a:hover{color:var(--accent)}
+.theme{min-height:40px;padding:0 14px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;font:inherit;font-size:14px;font-weight:500;cursor:pointer}
+.eyebrow{margin:0 0 8px;font-family:'JetBrains Mono',monospace;font-size:14px;color:var(--accent);letter-spacing:.04em}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:56px;align-items:center;padding-top:56px;padding-bottom:88px}
+.hero-text{display:flex;flex-direction:column;gap:24px}
+h1{font-weight:700;font-size:clamp(38px,5.2vw,66px);line-height:1.05;letter-spacing:-.02em}
+.lead{margin:0;font-size:19px;color:var(--muted);max-width:560px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;padding-top:6px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:10px;font-weight:600;text-decoration:none}
+.btn-primary{background:var(--btn);color:var(--btnink)}
+.btn-ghost{border:1.5px solid var(--ink);color:var(--ink)}
+.code{background:#14181F;color:#D8DEE6;border-radius:16px;padding:28px;font-family:'JetBrains Mono',monospace;font-size:14px;line-height:1.8}
+.code .dots{display:flex;gap:8px;padding-bottom:18px}
+.code .dots i{width:11px;height:11px;border-radius:50%;background:#3A4250}
+.code .g{color:#7DD3C0}.code .o{color:#F5B971}.code .m{color:#9AA4B2}
+.code div+div{margin-top:2px}
+.band{background:#14181F;color:#F6F5F1;border-block:1px solid var(--line)}
+.band .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px;padding-top:44px;padding-bottom:44px}
+.band b{display:block;font-family:'Space Grotesk',sans-serif;font-size:30px;line-height:1.2;color:#7DD3C0}
+.band span{color:#C4CBD5;font-size:15px}
+section{padding-top:88px}
+h2{font-size:clamp(30px,3.6vw,40px);letter-spacing:-.01em;margin-bottom:12px}
+.sub{margin:0 0 36px;color:var(--muted);max-width:680px}
+.role{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:32px;display:flex;flex-wrap:wrap;gap:20px 48px;margin-bottom:20px}
+.role .meta{flex:1 1 240px}
+.role .when{font-family:'JetBrains Mono',monospace;font-size:13px;color:var(--soft)}
+.role h3{margin:6px 0 2px;font-size:22px}
+.role .co{color:var(--muted)}
+.role ul{flex:3 1 480px;margin:0;padding-left:20px;color:var(--muted);display:flex;flex-direction:column;gap:9px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:28px;display:flex;flex-direction:column;gap:14px}
+.card h3{font-size:21px}
+.card p{margin:0;color:var(--muted)}
+.card svg{width:100%;height:auto;background:var(--tint);border-radius:10px;padding:10px}
+.dia rect{fill:var(--dia-fill);stroke:var(--dia-stroke);stroke-width:1.5}
+.dia text{fill:var(--ink);font-family:'JetBrains Mono',monospace;font-size:13px;text-anchor:middle}
+.dia text.s{font-size:12px;fill:var(--muted)}
+.dia .ln{stroke:var(--dia-stroke);stroke-width:1.5;fill:none}
+.dia .dash{stroke-dasharray:5 4}
+.arrowhead{fill:var(--dia-stroke)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px}
+.skills div{border-top:2px solid var(--ink);padding-top:16px}
+.skills h3{font-size:19px;margin-bottom:10px}
+.skills p{margin:0;color:var(--muted)}
+footer{margin-top:96px;background:#14181F;color:#F6F5F1;border-top:1px solid var(--line)}
+footer .wrap{padding-top:80px;padding-bottom:56px;display:flex;flex-direction:column;gap:28px}
+footer h2{font-size:clamp(32px,4.2vw,50px);letter-spacing:-.02em;max-width:760px;margin:0}
+footer .btn-primary{background:#7DD3C0;color:#14181F}
+footer .btn-ghost{border-color:#5B6472;color:#F6F5F1}
+footer small{color:#9AA4B2;font-size:14px;padding-top:24px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media (max-width:600px){.wrap{padding:0 20px}.role,.card{padding:22px}section{padding-top:64px}.hero{padding-bottom:64px}}
 </style>
 </head>
 <body>
-<div style="background: #F6F5F1; color: #14181F; font-family: Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.6">
 
-<header style="max-width: 1120px; margin: 0 auto; padding: 28px 32px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center">
-<a href="#top" style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; color: #14181F; text-decoration: none">amit<span style="color: #0F766E">.dev</span></a>
-<nav style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 15px; font-weight: 500">
-<a href="#work" style="color: #3A4250; text-decoration: none">Experience</a>
-<a href="#skills" style="color: #3A4250; text-decoration: none">Skills</a>
-<a href="#contact" style="color: #3A4250; text-decoration: none">Contact</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="arrowhead" d="M0 0L10 5L0 10z"/></marker></defs></svg>
+
+<header>
+<div class="wrap">
+<a class="logo" href="#top">amit<span>.dev</span></a>
+<nav aria-label="Main">
+<a href="#work">Experience</a>
+<a href="#reliability">Reliability</a>
+<a href="#skills">Skills</a>
+<a href="#contact">Contact</a>
+<button class="theme" id="themeBtn" type="button" aria-label="Switch between light and dark theme">Theme</button>
 </nav>
+</div>
 </header>
 
-<section id="top" style="max-width: 1120px; margin: 0 auto; padding: 72px 32px 96px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 56px; align-items: center">
-<div style="display: flex; flex-direction: column; gap: 24px">
-<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #0F5F58; letter-spacing: 0.04em">JAVA BACKEND ENGINEER · BENGALURU</p>
-<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(40px, 5.4vw, 68px); line-height: 1.04; letter-spacing: -0.02em">I build payment systems that don't charge you twice.</h1>
-<p style="margin: 0; font-size: 19px; color: #3A4250; max-width: 540px">Hi, I'm Amit. 5 years in software, most of it in fintech: payment gateways, Request-to-Pay, refunds and chargebacks, built with Java, Spring Boot and Kafka.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 12px; padding-top: 8px">
-<a href="#contact" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; background: #14181F; color: #F6F5F1; border-radius: 10px; font-weight: 600; text-decoration: none">Get in touch</a>
-<a href="#work" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border: 1.5px solid #14181F; color: #14181F; border-radius: 10px; font-weight: 600; text-decoration: none">See my work</a>
+<main id="top">
+<div class="wrap hero">
+<div class="hero-text">
+<p class="eyebrow" style="margin:0">JAVA BACKEND ENGINEER · BENGALURU</p>
+<h1>I build payment systems that don't charge you twice.</h1>
+<p class="lead">Hi, I'm Amit. 5 years in software, most of it in fintech: payment gateways, Request-to-Pay, refunds and chargebacks, and now crypto wallets and AI-powered support. Built with Java, Spring Boot and Kafka.</p>
+<div class="actions">
+<a class="btn btn-primary" href="#contact">Get in touch</a>
+<a class="btn btn-ghost" href="#work">See my work</a>
 </div>
 </div>
-<div style="background: #14181F; color: #D8DEE6; border-radius: 16px; padding: 28px; font-family: 'JetBrains Mono', monospace; font-size: 14px; line-height: 1.8">
-<div style="display: flex; gap: 8px; padding-bottom: 18px" aria-hidden="true"><span style="width: 11px; height: 11px; border-radius: 50%; background: #3A4250"></span><span style="width: 11px; height: 11px; border-radius: 50%; background: #3A4250"></span><span style="width: 11px; height: 11px; border-radius: 50%; background: #3A4250"></span></div>
-<div><span style="color: #7DD3C0">POST</span> /payments</div>
-<div style="color: #9AA4B2">Idempotency-Key: 7f3a-…-c21e</div>
-<div style="padding-top: 12px"><span style="color: #F5B971">→ 201</span> Created · payment captured</div>
-<div style="padding-top: 18px"><span style="color: #7DD3C0">POST</span> /payments <span style="color: #9AA4B2">(retry)</span></div>
-<div style="color: #9AA4B2">Idempotency-Key: 7f3a-…-c21e</div>
-<div style="padding-top: 12px"><span style="color: #F5B971">→ 200</span> Same result · no duplicate charge</div>
+<div class="code" aria-label="Example of an idempotent payment request">
+<div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+<div><span class="g">POST</span> /payments</div>
+<div class="m">Idempotency-Key: 7f3a-…-c21e</div>
+<div style="padding-top:12px"><span class="o">→ 201</span> Created · payment captured</div>
+<div style="padding-top:18px"><span class="g">POST</span> /payments <span class="m">(retry)</span></div>
+<div class="m">Idempotency-Key: 7f3a-…-c21e</div>
+<div style="padding-top:12px"><span class="o">→ 200</span> Same result · no duplicate charge</div>
 </div>
-</section>
+</div>
 
-<section style="background: #14181F; color: #F6F5F1">
-<div style="max-width: 1120px; margin: 0 auto; padding: 48px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px">
-<div><div style="font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 700; color: #7DD3C0">5 yrs</div><div style="color: #C4CBD5; font-size: 15px">in software engineering</div></div>
-<div><div style="font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 700; color: #7DD3C0">Fintech</div><div style="color: #C4CBD5; font-size: 15px">payment gateways and cross-border payments</div></div>
-<div><div style="font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 700; color: #7DD3C0">Open</div><div style="color: #C4CBD5; font-size: 15px">to roles in Bengaluru and Germany</div></div>
+<div class="band">
+<div class="wrap">
+<div><b>5 years</b><span>in software engineering</span></div>
+<div><b>Payments</b><span>gateways, wallets, cross-border</span></div>
+<div><b>Crypto &amp; AI</b><span>stablecoin wallets, AI support chatbot</span></div>
+<div><b>Open</b><span>to roles in Bengaluru and Germany</span></div>
 </div>
-</section>
-
-<section id="work" style="max-width: 1120px; margin: 0 auto; padding: 96px 32px 48px">
-<p style="margin: 0 0 8px; font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #0F5F58">01 · EXPERIENCE</p>
-<h2 style="margin: 0 0 40px; font-family: 'Space Grotesk', sans-serif; font-size: 40px; letter-spacing: -0.01em">Where I've worked</h2>
-<div style="display: flex; flex-direction: column; gap: 20px">
-
-<article style="background: #FFFFFF; border: 1px solid #E3E1DA; border-radius: 14px; padding: 32px; display: flex; flex-wrap: wrap; gap: 24px 48px">
-<div style="flex: 1 1 240px">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #5B6472">2026 — PRESENT</div>
-<h3 style="margin: 6px 0 2px; font-family: 'Space Grotesk', sans-serif; font-size: 22px">SDE II</h3>
-<div style="color: #3A4250">Fintech payments startup</div>
 </div>
-<ul style="flex: 3 1 480px; margin: 0; padding-left: 20px; color: #3A4250; display: flex; flex-direction: column; gap: 8px">
-<li>Building backend services for a cross-border payments platform with Java, Spring Boot and microservices.</li>
-<li>Working across frontend and backend on the merchant portal, with a focus on verifying flows end to end before release.</li>
+
+<section id="work" class="wrap">
+<p class="eyebrow">01 · EXPERIENCE</p>
+<h2>Where I've worked</h2>
+<p class="sub">Backend engineering for payments: correct, reliable and easy to operate.</p>
+
+<article class="role">
+<div class="meta">
+<div class="when">2026 — PRESENT</div>
+<h3>SDE II</h3>
+<div class="co">Fintech payments startup</div>
+</div>
+<ul>
+<li>Build backend services (Java, Spring Boot, microservices) for a cross-border payments platform.</li>
+<li>Develop the merchant portal end to end, frontend and backend, with flows tested end to end before release.</li>
+<li>Work on crypto and stablecoin payment features, including crypto wallet functionality.</li>
+<li>Integrating Freshworks (Freddy AI) with the payments backend: an AI support chatbot, a knowledge base and ticketing workflows.</li>
 </ul>
 </article>
 
-<article style="background: #FFFFFF; border: 1px solid #E3E1DA; border-radius: 14px; padding: 32px; display: flex; flex-wrap: wrap; gap: 24px 48px">
-<div style="flex: 1 1 240px">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #5B6472">DEC 2022 — JUL 2026</div>
-<h3 style="margin: 6px 0 2px; font-family: 'Space Grotesk', sans-serif; font-size: 22px">Software Engineer II</h3>
-<div style="color: #3A4250">TerraPay Solutions</div>
+<article class="role">
+<div class="meta">
+<div class="when">DEC 2022 — JUL 2026</div>
+<h3>Software Engineer II</h3>
+<div class="co">TerraPay Solutions</div>
 </div>
-<ul style="flex: 3 1 480px; margin: 0; padding-left: 20px; color: #3A4250; display: flex; flex-direction: column; gap: 8px">
+<ul>
 <li>Worked on Payment Gateway and Request-to-Pay (R2P) services in a Kafka-based microservice platform.</li>
 <li>Applied idempotency to reduce duplicate payments, and Saga-based flows to keep distributed transactions consistent.</li>
 <li>Built Kafka retry and dead-letter (DLQ) handling, and Resilience4j circuit breakers to keep services stable when partners failed.</li>
 <li>Worked on refunds and chargebacks in the merchant portal.</li>
 </ul>
 </article>
+</section>
+
+<section id="reliability" class="wrap">
+<p class="eyebrow">02 · RELIABILITY</p>
+<h2>How I keep payments correct</h2>
+<p class="sub">Money systems fail in boring ways: timeouts, retries and half-finished steps. These are the patterns I use so a payment stays correct when something goes wrong.</p>
+<div class="cards">
+
+<article class="card">
+<h3>Idempotent requests</h3>
+<svg class="dia" viewBox="0 0 320 64" role="img" aria-label="Client calls the API, which checks a key store">
+<rect x="8" y="14" width="84" height="36" rx="8"/><text x="50" y="37">Client</text>
+<line class="ln" x1="92" y1="32" x2="116" y2="32" marker-end="url(#arr)"/>
+<rect x="118" y="14" width="84" height="36" rx="8"/><text x="160" y="37">API</text>
+<line class="ln" x1="202" y1="32" x2="226" y2="32" marker-end="url(#arr)"/>
+<rect x="228" y="14" width="84" height="36" rx="8"/><text x="270" y="37">Key store</text>
+</svg>
+<p>A retried request returns the original result instead of charging again. Every payment call carries a unique key.</p>
+</article>
+
+<article class="card">
+<h3>Saga pattern</h3>
+<svg class="dia" viewBox="0 0 320 92" role="img" aria-label="Reserve, debit and settle steps, with a compensating path back on failure">
+<rect x="8" y="8" width="84" height="36" rx="8"/><text x="50" y="31">Reserve</text>
+<line class="ln" x1="92" y1="26" x2="116" y2="26" marker-end="url(#arr)"/>
+<rect x="118" y="8" width="84" height="36" rx="8"/><text x="160" y="31">Debit</text>
+<line class="ln" x1="202" y1="26" x2="226" y2="26" marker-end="url(#arr)"/>
+<rect x="228" y="8" width="84" height="36" rx="8"/><text x="270" y="31">Settle</text>
+<path class="ln dash" d="M270 44 Q160 90 50 44" marker-end="url(#arr)"/>
+<text class="s" x="160" y="72">undo earlier steps on failure</text>
+</svg>
+<p>A payment is a chain of steps across services. If a later step fails, the earlier ones are undone with compensating actions.</p>
+</article>
+
+<article class="card">
+<h3>Kafka retry and dead-letter queue</h3>
+<svg class="dia" viewBox="0 0 320 80" role="img" aria-label="A topic feeds a consumer, which retries and then sends failures to a dead-letter queue">
+<text class="s" x="160" y="14">retry with backoff</text>
+<rect x="8" y="24" width="84" height="36" rx="8"/><text x="50" y="47">Topic</text>
+<line class="ln" x1="92" y1="42" x2="116" y2="42" marker-end="url(#arr)"/>
+<rect x="118" y="24" width="84" height="36" rx="8"/><text x="160" y="47">Consumer</text>
+<line class="ln dash" x1="202" y1="42" x2="226" y2="42" marker-end="url(#arr)"/>
+<rect x="228" y="24" width="84" height="36" rx="8"/><text x="270" y="47">DLQ</text>
+</svg>
+<p>Failed messages are retried with backoff. If they still fail, they're parked in a dead-letter queue for review instead of blocking everything else.</p>
+</article>
+
+<article class="card">
+<h3>Circuit breakers</h3>
+<svg class="dia" viewBox="0 0 320 92" role="img" aria-label="A circuit breaker moving from closed to open to half-open and back to closed">
+<rect x="8" y="8" width="84" height="36" rx="8"/><text x="50" y="31">Closed</text>
+<line class="ln" x1="92" y1="26" x2="116" y2="26" marker-end="url(#arr)"/>
+<rect x="118" y="8" width="84" height="36" rx="8"/><text x="160" y="31">Open</text>
+<line class="ln" x1="202" y1="26" x2="226" y2="26" marker-end="url(#arr)"/>
+<rect x="228" y="8" width="84" height="36" rx="8"/><text x="270" y="31">Half-open</text>
+<path class="ln dash" d="M270 44 Q160 90 50 44" marker-end="url(#arr)"/>
+<text class="s" x="160" y="72">test again, then recover</text>
+</svg>
+<p>When a partner system keeps failing, calls pause briefly so the rest of the platform stays up. Then it's tested again carefully. I use Resilience4j.</p>
+</article>
 
 </div>
 </section>
 
-<section id="skills" style="max-width: 1120px; margin: 0 auto; padding: 48px 32px 96px">
-<p style="margin: 0 0 8px; font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #0F5F58">02 · SKILLS</p>
-<h2 style="margin: 0 0 40px; font-family: 'Space Grotesk', sans-serif; font-size: 40px; letter-spacing: -0.01em">What I work with</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 20px">
-<div style="border-top: 2px solid #14181F; padding-top: 18px"><h3 style="margin: 0 0 12px; font-family: 'Space Grotesk', sans-serif; font-size: 19px">Languages &amp; frameworks</h3><p style="margin: 0; color: #3A4250">Java · Spring Boot · REST APIs · Microservices</p></div>
-<div style="border-top: 2px solid #14181F; padding-top: 18px"><h3 style="margin: 0 0 12px; font-family: 'Space Grotesk', sans-serif; font-size: 19px">Data &amp; messaging</h3><p style="margin: 0; color: #3A4250">Apache Kafka · PostgreSQL · Docker</p></div>
-<div style="border-top: 2px solid #14181F; padding-top: 18px"><h3 style="margin: 0 0 12px; font-family: 'Space Grotesk', sans-serif; font-size: 19px">Reliability patterns</h3><p style="margin: 0; color: #3A4250">Idempotency · Saga pattern · Retry &amp; DLQ pipelines · Circuit breakers (Resilience4j)</p></div>
+<section id="skills" class="wrap">
+<p class="eyebrow">03 · SKILLS</p>
+<h2>What I work with</h2>
+<p class="sub">Tools I've used in real systems.</p>
+<div class="skills">
+<div><h3>Backend</h3><p>Java · Spring Boot · REST APIs · Microservices</p></div>
+<div><h3>Data &amp; messaging</h3><p>Apache Kafka · PostgreSQL · Docker</p></div>
+<div><h3>Reliability patterns</h3><p>Idempotency · Saga pattern · Retry &amp; DLQ pipelines · Circuit breakers (Resilience4j)</p></div>
+<div><h3>Crypto &amp; stablecoin payments</h3><p>Crypto wallets · Stablecoin payments · Cross-border payments</p></div>
+<div><h3>AI &amp; integrations</h3><p>Freshworks Freddy AI · AI chatbots · Ticketing system integration · AI-assisted development (Claude Code)</p></div>
 </div>
 </section>
+</main>
 
-<footer id="contact" style="background: #14181F; color: #F6F5F1">
-<div style="max-width: 1120px; margin: 0 auto; padding: 88px 32px; display: flex; flex-direction: column; gap: 28px">
-<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: clamp(34px, 4.4vw, 52px); letter-spacing: -0.02em; max-width: 760px">Hiring a backend engineer for payments? Let's talk.</h2>
-<div style="display: flex; flex-wrap: wrap; gap: 12px">
-<a href="mailto:amittandon135@gmail.com" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; background: #7DD3C0; color: #14181F; border-radius: 10px; font-weight: 600; text-decoration: none">amittandon135@gmail.com</a>
-<a href="https://github.com/amitpay" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border: 1.5px solid #5B6472; color: #F6F5F1; border-radius: 10px; font-weight: 600; text-decoration: none">GitHub</a>
+<footer id="contact">
+<div class="wrap">
+<h2>Hiring a backend engineer for payments? Let's talk.</h2>
+<div class="actions">
+<a class="btn btn-primary" href="mailto:amittandon135@gmail.com">amittandon135@gmail.com</a>
+<a class="btn btn-ghost" href="https://github.com/amitpay">GitHub</a>
 </div>
-<p style="margin: 0; padding-top: 32px; color: #9AA4B2; font-size: 14px">© 2026 Amit · Bengaluru, India</p>
+<small>© 2026 Amit · Bengaluru, India</small>
 </div>
 </footer>
 
-</div>
+<script>
+(function(){
+var b=document.getElementById('themeBtn');
+b.addEventListener('click',function(){
+var d=document.documentElement;
+var t=d.getAttribute('data-theme')==='dark'?'light':'dark';
+d.setAttribute('data-theme',t);
+try{localStorage.setItem('theme',t);}catch(e){}
+});
+})();
+</script>
 </body>
 </html>
