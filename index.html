@@ -188,14 +188,14 @@ footer small{color:#9AA4B2;font-size:14px;padding-top:24px}
 
 <article class="card">
 <h3>Saga pattern</h3>
-<svg class="dia" viewBox="0 0 320 92" role="img" aria-label="Reserve, debit and settle steps, with a compensating path back on failure">
+<svg class="dia" viewBox="0 0 320 100" role="img" aria-label="Reserve, debit and settle steps, with a compensating path back on failure">
 <rect x="8" y="8" width="84" height="36" rx="8"/><text x="50" y="31">Reserve</text>
 <line class="ln" x1="92" y1="26" x2="116" y2="26" marker-end="url(#arr)"/>
 <rect x="118" y="8" width="84" height="36" rx="8"/><text x="160" y="31">Debit</text>
 <line class="ln" x1="202" y1="26" x2="226" y2="26" marker-end="url(#arr)"/>
 <rect x="228" y="8" width="84" height="36" rx="8"/><text x="270" y="31">Settle</text>
-<path class="ln dash" d="M270 44 Q160 90 50 44" marker-end="url(#arr)"/>
-<text class="s" x="160" y="72">undo earlier steps on failure</text>
+<path class="ln dash" d="M270 44 Q160 74 50 44" marker-end="url(#arr)"/>
+<text class="s" x="160" y="90">undo earlier steps on failure</text>
 </svg>
 <p>A payment is a chain of steps across services. If a later step fails, the earlier ones are undone with compensating actions.</p>
 </article>
@@ -215,14 +215,14 @@ footer small{color:#9AA4B2;font-size:14px;padding-top:24px}
 
 <article class="card">
 <h3>Circuit breakers</h3>
-<svg class="dia" viewBox="0 0 320 92" role="img" aria-label="A circuit breaker moving from closed to open to half-open and back to closed">
+<svg class="dia" viewBox="0 0 320 100" role="img" aria-label="A circuit breaker moving from closed to open to half-open and back to closed">
 <rect x="8" y="8" width="84" height="36" rx="8"/><text x="50" y="31">Closed</text>
 <line class="ln" x1="92" y1="26" x2="116" y2="26" marker-end="url(#arr)"/>
 <rect x="118" y="8" width="84" height="36" rx="8"/><text x="160" y="31">Open</text>
 <line class="ln" x1="202" y1="26" x2="226" y2="26" marker-end="url(#arr)"/>
 <rect x="228" y="8" width="84" height="36" rx="8"/><text x="270" y="31">Half-open</text>
-<path class="ln dash" d="M270 44 Q160 90 50 44" marker-end="url(#arr)"/>
-<text class="s" x="160" y="72">test again, then recover</text>
+<path class="ln dash" d="M270 44 Q160 74 50 44" marker-end="url(#arr)"/>
+<text class="s" x="160" y="90">test again, then recover</text>
 </svg>
 <p>When a partner system keeps failing, calls pause briefly so the rest of the platform stays up. Then it's tested again carefully. I use Resilience4j.</p>
 </article>
